@@ -1,0 +1,54 @@
+APLICAÇÃO GERENTE
+
+Funcionalidade "Logar" na tela "Login" - 1
+Integração com BackEnd na tela "Produtos" - 1
+Integração com BackEnd na tela "Incluir" - 1
+Layout de campos na tela "Incluir" - 1
+Upload de Imagem na tela "Incluir" - 1
+Funcionalidade "Concluir" na tela "Incluir" - 1
+
+Integração com BackEnd na tela "Alterar" - 2
+Layout de campos na tela "Alterar" - 2
+Upload de Imagem na tela "Alterar" - 2
+Funcionalidade "Concluir" na tela "Alterar" - 2
+Integração com BackEnd na tela "Excluir" - 2
+Funcionalidade "Concluir" na tela "Excluir" - 2
+Integração com BackEnd na tela "Estoque" - 2
+Funcionalidade "Concluir" na tela "Estoque" - 2
+
+Funcionalidade "Pesquisar" na tela "Produtos" - 3
+Funcionalidade "Limpar" na tela "Produtos" - 3
+Integração com BackEnd na tela "Filtros" - 3
+Funcionalidade ""Aplicar" na tela "Filtros" - 3
+Funcionalidade ""Limpar" na tela "Filtros" - 3
+
+Cadastro de usuários - 4
+
+APLICAÇÃO VENDAS
+
+Tela "Pesquisa"
+Botão de aplicar na tela de filtros
+Botão de limpar na tela de filtros
+Funcionalidade de "Calculo de frete" na tela de produto
+Funcionalidade "Comprar" no detalhe do produto
+Funcionalidade de "Calculo de frete" na tela de carrinho
+Funcionalidade de alteração de quantidade na tela carrinho
+Funcionalidade remover de quantidade na tela carrinho
+Corrigir botão "Finalizar" na tela de carrinho
+Funcionalidade "Continuar Comprando" na tela de carrinho
+Tela "Detalhes de Entrega" depois do carrinho
+Funcionalidade de alteração do endereço de entrega
+Tela "Pagamento" depois dos detalhe de entrega
+Tela "Conclusão do Pedido" depois do pagamento
+Tela "Detalhe do Pedido"
+Funcionalidade "Cancelar Pedido"
+Integração com Dados Fake
+Integração com Backend
+Tela "Esqueceu a senha"
+Tela "Cadastre-se"
+Tela "Perfil"
+Tela "Pedidos"
+Tela "Sobre Nós"
+Tela "Ajuda"
+Tela "Contato" 
+

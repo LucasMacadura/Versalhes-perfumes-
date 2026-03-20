@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="36"
+   height="36"
+   viewBox="0 0 36 36"
+   fill="none"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="perfil_roxo.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="10.645885"
+     inkscape:cx="15.029281"
+     inkscape:cy="4.5557509"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <g
+     clip-path="url(#clip0_888_574)"
+     id="g2"
+     transform="matrix(1.44,0,0,1.3773894,0,-0.68869468)">
+    <path
+       d="m 17.1875,10.3012 c 0,1.2997 -0.4939,2.5462 -1.3729,3.4652 -0.8791,0.9191 -2.0714,1.4354 -3.3146,1.4354 -1.2432,0 -2.4355,-0.5163 -3.31456,-1.4354 C 8.30636,12.8474 7.8125,11.6009 7.8125,10.3012 7.8125,9.00149 8.30636,7.75501 9.18544,6.83598 10.0645,5.91694 11.2568,5.40063 12.5,5.40063 c 1.2432,0 2.4355,0.51631 3.3146,1.43535 0.879,0.91903 1.3729,2.16551 1.3729,3.46522 z"
+       fill="#5f00d9"
+       id="path1" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       d="M 0,13.5682 C 0,10.1023 1.31696,6.77834 3.66117,4.32758 6.00537,1.87682 9.18479,0.5 12.5,0.5 c 3.3152,0 6.4946,1.37682 8.8388,3.82758 C 23.683,6.77834 25,10.1023 25,13.5682 c 0,3.4659 -1.317,6.7898 -3.6612,9.2406 -2.3442,2.4507 -5.5236,3.8276 -8.8388,3.8276 -3.31521,0 -6.49463,-1.3769 -8.83883,-3.8276 C 1.31696,20.358 0,17.0341 0,13.5682 Z M 12.5,2.13352 C 10.4403,2.13364 8.42245,2.74179 6.67875,3.88797 4.93506,5.03416 3.53638,6.67179 2.64369,8.61239 1.75101,10.553 1.4006,12.7177 1.63281,14.8573 1.86502,16.9969 2.6704,19.0245 3.95625,20.7067 5.06563,18.8379 7.50781,16.8352 12.5,16.8352 c 4.9922,0 7.4328,2.0011 8.5438,3.8715 1.2858,-1.6822 2.0912,-3.7098 2.3234,-5.8494 C 23.5994,12.7177 23.249,10.553 22.3563,8.61239 21.4636,6.67179 20.0649,5.03416 18.3212,3.88797 16.5776,2.74179 14.5597,2.13364 12.5,2.13352 Z"
+       fill="#5f00d9"
+       id="path2" />
+  </g>
+  <defs
+     id="defs2">
+    <clipPath
+       id="clip0_888_574">
+      <rect
+         width="25"
+         height="26.1364"
+         fill="#ffffff"
+         transform="translate(0,0.5)"
+         id="rect2"
+         x="0"
+         y="0" />
+    </clipPath>
+  </defs>
+</svg>

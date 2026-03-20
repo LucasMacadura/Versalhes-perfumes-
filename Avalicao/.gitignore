@@ -1,0 +1,91 @@
+# Flutter / Dart / Pub
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+build/
+doc/api/
+flutter_export_environment.sh
+
+# Gerados automaticamente (registrants e cmake)
+lib/generated_plugin_registrant.dart
+linux/flutter/
+windows/flutter/
+macos/Flutter/
+macos/Pods/
+ios/Flutter/
+ios/Pods/
+ios/Flutter/ephemeral/
+ios/Runner/GeneratedPluginRegistrant.*
+android/.gradle/
+android/app/build/
+android/captures/
+
+# Arquivos de build temporários
+*.lock~
+*.tmp
+*.bak
+*.swp
+*.log
+
+# Obfuscation / Symbolication
+app.*.symbols
+*.map.json
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# VS Code / IntelliJ / Android Studio
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+*.xcworkspace
+*.xcuserdatad
+*.xcuserstate
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+!default.pbxuser
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+
+# Xcode / iOS
+DerivedData/
+ios/build/
+*.xcuserstate
+*.xcsettings
+*.moved-aside
+
+# macOS
+macos/build/
+macos/Flutter/ephemeral/
+
+# Windows
+windows/build/
+
+# Linux
+linux/build/
+
+# Web
+web/generated_plugin_registrant.dart
+
+# Firebase (caso use)
+google-services.json
+GoogleService-Info.plist
+
+# Arquivos de ambiente
+.env
+.env.*
+
+# Cobertura de testes
+coverage/
+
+# Outras pastas opcionais
+test/temp/
